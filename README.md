@@ -8,7 +8,7 @@ I'm a beginner operations professional who builds production internal tools, wor
 A custom operations CRM and traffic-reporting website for a company that manages traveling leasing specialists across client apartment properties. It replaced manual spreadsheets and email threads for tracking nightly traffic reports, assignments, schedules, and employee points, and gives leadership real-time visibility across active assignments. A companion Python automation suite generates reports, reminders, and weekly itineraries from live data.
 <br>**Stack:** React (Vite, Tailwind CSS, React Router, Recharts) · FastAPI · PostgreSQL · Docker · Railway · Python automations (Microsoft Graph / Outlook)
 
-### Savings Quest (Personal Savings Platform) &nbsp;·&nbsp; *Source is private*
+### Savings Quest (Personal Savings Platform) &nbsp;·&nbsp; [Live App](https://ashaweeee.github.io/savings-quest/) · [Source](https://github.com/ashaweeee/savings-quest)
 A savings tracker I built for myself and my friends to replace a boring Excel savings sheet. It tracks savings across accounts, lets you set a yearly savings goal, and shows progress toward that goal with a progress ring (the circle that fills up as you save). A projection graph shows your actual progress against your plan and goal, and a month-end check-in walks through each account on one page. Your numbers stay saved in your own browser, and Python scripts turn monthly statements into update files you can load in.
 <br>**Stack:** HTML · CSS · JavaScript (SVG charts, browser localStorage) · Python
 
