@@ -1,6 +1,6 @@
-# Hi, I'm Ashley 👋
+# Hi, I'm Ashley
 
-I'm an operations professional who builds production internal tools, workflow automations, and interactive web apps, using AI coding tools like Claude Code to go from a manual process to working software.
+I'm a beginner operations professional who builds production internal tools, workflow automations, and interactive web apps, using AI coding tools like Claude Code to go from a manual process to working software. Saving time and avoiding human error in reports. 
 
 ## Featured Projects
 
@@ -9,12 +9,12 @@ A custom operations CRM and traffic-reporting website for a company that manages
 <br>**Stack:** React (Vite, Tailwind CSS, React Router, Recharts) · FastAPI · PostgreSQL · Docker · Railway · Python automations (Microsoft Graph / Outlook)
 
 ### Scratch Savings
-A daily scratch-off habit tracker for building savings: scratch a card each day to reveal a small purchase amount to set aside, build streaks, work toward a savings goal, and review your history. Includes magic-link sign-in, streak milestone unlocks, and bank-account linking.
+A daily scratch-off habit tracker for building savings: scratch a card each day to reveal a small purchase amount to set aside, build streaks, work toward a savings goal, and review your history. Includes magic-link sign-in, streak milestone unlocks, and bank-account linking. Gamify savings!
 <br>**Stack:** Next.js · React · TypeScript · Prisma · PostgreSQL · Tailwind CSS · Plaid · Stripe
 <br>🔗 [Live app](https://scratchoffsavings.com) · *Source is private*
 
 ### Sudoku
-A Sudoku game with Easy, Medium, and Hard difficulties. It generates a fresh puzzle for each game, supports pencil notes, highlights mistakes, and tracks your time. Built as an app for the [Plexi](https://www.plexiapp.com/) terminal workspace using its Python SDK.
+First thing I ever made! A Sudoku game with Easy, Medium, and Hard difficulties. It generates a fresh puzzle for each game, supports pencil notes, highlights mistakes, and tracks your time. Built as an app for the [Plexi](https://www.plexiapp.com/) terminal workspace using its Python SDK.
 <br>**Stack:** Python · Plexi SDK
 <br>🔗 [Source](https://github.com/ashaweeee/sudoku)
 
